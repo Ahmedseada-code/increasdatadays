@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="increasdatadays/increasdatadays.vcxproj" Id="a3d9bea6-ab55-486d-a944-63f25add06e7" />
+</Solution>
